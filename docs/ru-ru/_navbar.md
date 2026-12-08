@@ -1,5 +1,0 @@
-<!-- markdownlint-disable MD041 -->
-- Язык
-
-  - [:gb: EN](/)
-  - [:ru: RU](/ru-ru/)

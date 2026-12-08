@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://arthousedotexe.github.io/music-library-conventions/sitemap.xml

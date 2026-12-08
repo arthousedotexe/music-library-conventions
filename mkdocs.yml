@@ -1,0 +1,102 @@
+site_name: Music Library Conventions
+site_description: Personal conventions for music library organization and maintenance
+site_url: https://arthousedotexe.github.io/music-library-conventions/
+copyright: Content is dedicated to the public domain under the <a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank">CC0 1.0 Universal license</a>.
+
+theme:
+  name: material
+  palette:
+    - media: "(prefers-color-scheme)"
+      toggle:
+        icon: material/brightness-auto
+        name: Switch to light mode
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      toggle:
+        icon: material/brightness-4
+        name: Switch to system preference
+  features:
+    - navigation.sections
+    - navigation.top
+    - search.suggest
+    - search.highlight
+
+extra:
+  social:
+    - icon: fontawesome/brands/discord
+      link: https://discord.com/users/483670668400132096/
+      name: Discord
+    - icon: fontawesome/brands/telegram
+      link: https://t.me/arthousedotexe
+      name: Telegram
+    - icon: fontawesome/brands/github
+      link: https://github.com/arthousedotexe/music-library-conventions
+      name: Github
+
+extra_css:
+  - stylesheets/extra.css
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - footnotes
+
+plugins:
+  - search
+  - llmstxt:
+      full_output: llms-full.txt
+      sections:
+        Documentation:
+          - "*/index.md"
+          - "*/library-structure/index.md"
+          - "*/audio-formats/index.md"
+          - "*/lyrics/index.md"
+          - "*/covers-and-booklets/index.md"
+          - "*/ripping/index.md"
+          - "*/tags/index.md"
+          - "*/indexing/index.md"
+          - "*/changelog.md"
+  - i18n:
+      docs_structure: folder
+      fallback_to_default: true
+      reconfigure_material: true
+      reconfigure_search: true
+      languages:
+        - locale: en
+          default: true
+          name: English
+          build: true
+        - locale: ru
+          name: Русский
+          build: true
+          nav_translations:
+            Contents: Оглавление
+            About: О проекте
+            Homepage: Главная
+            Library Structure: Структура библиотеки
+            Audio Formats: Аудиоформаты
+            Lyrics: Тексты песен
+            Covers, Scans, Booklets: Обложки, сканы, буклеты
+            Ripping: Риппинг
+            Tags: Теги
+            Indexing: Индексация
+            Changelog: История изменений
+
+nav:
+  - Homepage: index.md
+  - Contents:
+    - Library Structure: library-structure/index.md
+    - Audio Formats: audio-formats/index.md
+    - Lyrics: lyrics/index.md
+    - Covers, Scans, Booklets: covers-and-booklets/index.md
+    - Ripping: ripping/index.md
+    - Tags: tags/index.md
+    - Indexing: indexing/index.md
+  - About:
+    - Changelog: changelog.md
