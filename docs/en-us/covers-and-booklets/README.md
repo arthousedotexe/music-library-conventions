@@ -14,7 +14,7 @@ Only one cover is embedded, with the Front Cover type.
 
 For other types of covers, `PNG` format is used if they are available in this format, otherwise `JPEG`. Conversion from `JPEG` to `PNG` is not allowed.  
 I use [oxipng](https://github.com/oxipng/oxipng) for efficient lossless compression of files in `PNG` format, optimization level: 2 (default).  
-According to my observations, covers take up 10-25% less space.
+Based on my observations, covers compressed with oxipng take up about 10-25% less space.
 
 External release cover is named `cover` and is located next to audio files.
 
@@ -39,9 +39,9 @@ Additional covers include alternative single/album covers, unreleased materials,
 Booklets do not belong to this category, they are described in the next section.
 Consider the following example:
 
-1. In 2019, single Fly Out West is released and has the following cover:
+1. In 2019, single [Fly Out West](https://open.spotify.com/album/5AyeXsonrznZMqynW61gY9) is released and has the following cover:
 ![Single cover](../../images/covers-example-single.png)
-2. On the same day, the EP Bipolar is released, including this song as track 5 and using the album cover:
+2. On the same day, EP [Bipolar](https://open.spotify.com/album/60jUlxAOAcsiQUEW0XLroT) is released, including this song as track 5 and using the album cover:
 ![Album](../../images/covers-example-album.png)
 3. Thus the single cover is lost, which is not good, so I save it separately.
 

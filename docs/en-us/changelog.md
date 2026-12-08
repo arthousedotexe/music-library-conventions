@@ -2,6 +2,14 @@
 
 # Changelog
 
+## 2026-12-08
+
+### Fixed
+
+- Minor document corrections.
+
+---
+
 ## 2026-10-30
 
 ### Fixed

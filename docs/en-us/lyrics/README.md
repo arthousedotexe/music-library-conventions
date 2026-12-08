@@ -2,7 +2,7 @@
 
 ## Lyrics files
 
-Instead of embedded tag, I use external lyrics files to store and display song lyrics.  
+Instead of embedded tags, I use external lyrics files to store and display song lyrics.  
 They are located in the same folder as the audio files, and use the same base filename with the `.lrc` extension.  
 These files contain line-synchronized lyrics.
 
