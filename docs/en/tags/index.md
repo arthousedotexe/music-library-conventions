@@ -3,7 +3,7 @@
 # Tags
 
 !!! danger "Caution"
-    This section describes how I personally tag audio files. The information contained here may have certain shortcomings, differ from other people's opinions, deviate from recommendations in guides and wikis, and not follow tagging best practices.  
+    This section describes how I personally tag audio files. Information contained here may have certain shortcomings, differ from other people's opinions, deviate from recommendations in guides and wikis, and not follow tagging best practices.  
     I will use my own experience and experience of others to explain various controversial points and compromises.
 
 !!! warning

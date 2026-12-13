@@ -25,7 +25,7 @@ External release cover is named `cover` and is located next to audio files.
     About scanning process, see [MusicHoarders Wiki](https://musichoarders.xyz/guides/scanning-media).  
     Scan naming rules are covered in the [same place](https://musichoarders.xyz/reference/naming-scans). However, I keep all scans and other covers filenames in lowercase.
 
-To scan covers from physical releases, I use HP LaserJet Professional M1132 MFP (Contact Image Sensor scanner).  
+To scan covers from physical releases, I use HP LaserJet Professional M1132 MFP.  
 Scanning is performed at a resolution of 600 dpi.
 
 Scanned covers are located in the `scans` directory, even if scan was not made by me.
@@ -36,7 +36,7 @@ Scanned covers are located in the `scans` directory, even if scan was not made b
 ## Additional Covers
 
 Additional covers include alternative single/album covers, unreleased materials, posters, and so on.  
-Booklets do not belong to this category, they are described in the next section.
+Booklets do not belong to this category, they are described in the next section.  
 Consider the following example:
 
 1. In 2019, single [Fly Out West](https://open.spotify.com/album/5AyeXsonrznZMqynW61gY9) is released and has the following cover:
@@ -58,7 +58,7 @@ For example: `cover 1.03`, `cover 1.09`.
 Naming for alternative covers for releases: `cover <Cover number>`.  
 For example: `cover 3` means the third alternative release cover.
 
-Naming for other covers: `video background`, `poster`.  
+Naming for other covers: `video background`, `poster`, etc.  
 
 ## Booklets
 

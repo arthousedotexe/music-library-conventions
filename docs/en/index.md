@@ -1,6 +1,6 @@
 # Welcome
 
-**_Last update: 2026-12-08_**
+**_Last update: 2026-12-13_**
 
 These conventions define how I organize and maintain my music library, with the goal of keeping it **consistent**.
 

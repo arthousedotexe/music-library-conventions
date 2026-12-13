@@ -24,7 +24,7 @@ For example:
 
 ---
 
-The path to physical release follows this structure:
+The path to a physical release follows this structure:
 
 ```text
 <Library directory>/CD/<Album Artist>/[<Catalog Number>] [Log score] [Self-rip tag] <Release Year> - <Album Title>
@@ -41,7 +41,7 @@ Forbidden characters in directory names (replaced with underscore character `_`)
 
 - Characters that are invalid in Windows: `\/:*?"<>|`.
 - ASCII control characters.
-- Non-breaking spaces.
+- Non-breaking and zero-width spaces.
 - The dot character `.`, because directory names cannot end with it on Windows.
 
 !!! warning
@@ -82,11 +82,11 @@ Forbidden characters in file names (replaced with underscore character `_`):
 
 - Characters that are invalid in Windows: `\/:*?"<>|`.
 - ASCII control characters.
-- Non-breaking spaces.
+- Non-breaking and zero-width spaces.
 
 !!! warning
     Fancy Unicode characters that resemble ASCII letters, numbers, or punctuation marks are replaced with their ASCII equivalents, or with underscore if no equivalent exists. For more details, see [guide by a MusicHoarders member](https://musichoarders.xyz/reference/bibles/the-salty-bible/#35-do-not-use-fancy-unicode-symbols-for-common-punctuation-marks).  
-    This applies only when such Unicode characters carry no semantic weight.
+    This applies only when such Unicode characters carry no semantic weight.  
     This does not apply when Unicode characters are used intentionally (as in this [Bandcamp release](https://00000ooooo.bandcamp.com/album/--5)) or are [part of a writing system](https://en.wikipedia.org/wiki/Japanese_punctuation).
 
 Examples:

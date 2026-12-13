@@ -28,7 +28,7 @@ I do not use ID Tags.
 ## Lyrics Content
 
 I avoid characters that cause parsing or rendering issues in music players I use.  
-There is no fixed list, i rely on [guide by a MusicHoarders member](https://musichoarders.xyz/reference/bibles/the-salty-bible/#35-do-not-use-fancy-unicode-symbols-for-common-punctuation-marks) and also account for a few other characters, such as specific whitespace characters.
+There is no fixed list, i rely on [guide by a MusicHoarders member](https://musichoarders.xyz/reference/bibles/the-salty-bible/#35-do-not-use-fancy-unicode-symbols-for-common-punctuation-marks) and also take info account few other characters, such as zero-width spaces.
 
 I use line-synchronized lyrics, which look like this:
 

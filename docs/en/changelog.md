@@ -2,6 +2,14 @@
 
 # Changelog
 
+## 2026-12-13
+
+### Fixed
+
+- Minor document corrections.
+
+---
+
 ## 2026-12-08
 
 ### Changed
@@ -285,7 +293,6 @@
 ### Changed
 
 - Comprehensive stylistic revision of all document sections to improve precision and phrasing quality.
-- Added Windows-reserved device names to the list of forbidden characters in filenames ([Library Structure](../library-structure/index.md) section).
 - Significantly improved the [Tags](../tags/index.md) section:
   - Clarified specifics of the `ID3v2.3` format.
   - Added references to other tag mapping tables: HydrogenAudio, Mp3tag, and MusicBrainz.
