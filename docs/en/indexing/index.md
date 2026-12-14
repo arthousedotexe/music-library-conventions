@@ -1,3 +1,5 @@
+<!-- markdownlint-disable MD007 -->
+
 # Indexing
 
 ## Index file structure
@@ -43,13 +45,13 @@ File contains brief information about the release, specifically:
   - For CD release, the following are also specified:
     - Catalog number (`Catalog Number` tag) in the format `[Catalog Number]`: `[ARCH-0001]`.
     - Log score obtained with cambia, in the format `[XX%LOG]`: `[100%LOG]`.
-    - Self-rip tag: `[SELF-RIP]`.
+    - Self-rip tag: `[SELF-RIP]`.  
 
-    Result:
+      Result:
 
-    ```text
-    CD [FLAC/16-bit/44.1 kHz] [ARCH-0001] [100%LOG] [SELF-RIP]
-    ```
+      ```text
+      CD [FLAC/16-bit/44.1 kHz] [ARCH-0001] [100%LOG] [SELF-RIP]
+      ```
 
 - Tracklist, when applicable.  
   **Note №1:** if the release has one disc, track numbers omit the disc number while keeping leading zero, for example: `01`, `09`.  
@@ -60,16 +62,16 @@ File contains brief information about the release, specifically:
 - Additional notes, when applicable.
 
 - Search hashtags:
-  - Source.
-  - Self-rip hashtag (`#selfrip`).
-  - Release year.  
+    - Source.
+    - Self-rip hashtag (`#selfrip`).
+    - Release year.  
     **Note:** the year comes first, followed by the letter y, because hashtags containing only numbers are not recognized by Telegram and do not become clickable. For example: `#2012y`.
-  - Release decade: `#2010s`, `#1980s`.
-  - Genres and subgenres: normalized into hashtags (converted to lowercase, spaces, hyphens and other punctuation are removed).  
-  - Vocal classification, for example: `#instrumental`, `#femalevocalist`, `#malevocalist`, `#choir`.
-  - Indie hashtag (`#indie`).
-  - Vocal or performance language, for example: `#english`, `#russian`, `#german`, `#japanese`.
-  - Other hashtags.
+    - Release decade: `#2010s`, `#1980s`.
+    - Genres and subgenres: normalized into hashtags (converted to lowercase, spaces, hyphens and other punctuation are removed).  
+    - Vocal classification, for example: `#instrumental`, `#femalevocalist`, `#malevocalist`, `#choir`.
+    - Indie hashtag (`#indie`).
+    - Vocal or performance language, for example: `#english`, `#russian`, `#german`, `#japanese`.
+    - Other hashtags.
 
 ## Examples
 
@@ -77,7 +79,7 @@ File contains brief information about the release, specifically:
 
 ```text
 💿 **Album:** 二人称
-🔗 **Album aliases:** Nininshou, Second Person
+🔗 **Release aliases:** Nininshou, Second Person
 👤 **Artist:** ヨルシカ
 🔗 **Artist aliases:** Yorushika
 📅 **Release year:** 2026
