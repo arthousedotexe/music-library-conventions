@@ -147,7 +147,7 @@ WEB [AAC/192 kbps VBR/48 kHz]: track 1.09
 
 ### Tracklist
 
-Tracklist is not added if release is a single.
+Tracklist is not added if release contains only one track.
 
 If release has one disc, track numbers omit the disc number while keeping leading zero, for example:
 
