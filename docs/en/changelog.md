@@ -2,6 +2,14 @@
 
 # Changelog
 
+## 2026-12-27
+
+### Fixed
+
+- Significantly improved readability in the [Indexing](../indexing/index.md) section.
+
+---
+
 ## 2026-12-14
 
 ### Fixed
@@ -159,7 +167,7 @@
 ### Changed
 
 - Moved all images to the `docs/images` directory in the project root.
-- Renamed the "Covers, booklets" section to [Covers, Scans, Booklets](../covers-and-booklets/index.md) section.
+- Renamed the "Covers, booklets" section to the [Covers, Scans, Booklets](../covers-and-booklets/index.md) section.
 - Changed naming rules for covers and other materials, added information about physical release scans in the [Covers, Scans, Booklets](../covers-and-booklets/index.md) section.
 - Improved wording across the document.
 
@@ -242,9 +250,9 @@
 
 ### Added
 
-- `Arranger` tag added to Extended Tags [Tags](../tags/index.md) section.
-- `Composer Sort` tag added to Specialized Tags [Tags](../tags/index.md) section.
-- `Engineer`, `Lyricist` tags added to Excluded Tags [Tags](../tags/index.md) section.
+- `Arranger` tag added to Extended Tags in the [Tags](../tags/index.md) section.
+- `Composer Sort` tag added to Specialized Tags in the [Tags](../tags/index.md) section.
+- `Engineer`, `Lyricist` tags added to Excluded Tags in the [Tags](../tags/index.md) section.
 
 ### Fixed
 
