@@ -76,34 +76,6 @@
 - `🕰 **Total duration:** 1:21:45`
 - `🕰 **Duration:** 3:02` (слово Total опускается в случае синглов)
 
-### Информация о компакт-диске
-
-Добавляется в файл только в том случае, если релиз выпускается на CD.  
-  
-Указываются:
-  
-- Каталожный номер (тег `Catalog Number`).
-- Отметки о наличии .cue и .log файлов: `[CUE+LOG]`, `[NO CUE]`, `[NO LOG]`.
-- Оценка лога (log score), полученная в [cambia](https://logs.musichoarders.xyz/), в формате `[XX%LOG]`: `[100%LOG]`.
-- Отметка о собственном рипе: `[SELF-RIP]`.
-
-Например:
-
-```text
-ℹ️ **CD Info:**
-[ARCH-0001] [CUE+LOG] [100%LOG]
-```
-
-```text
-ℹ️ **CD Info:**
-[UPCH-2209] [CUE+LOG] [100%LOG] [SELF-RIP]
-```
-
-```text
-ℹ️ **CD Info:**
-[ARS-023] [NO CUE] [60%LOG]
-```
-
 ### Качество
 
 Формат качества для релизов в формате без потерь:
@@ -145,6 +117,34 @@ WEB [AAC/256 kbps VBR/48 kHz]
 WEB [FLAC/16-bit/44.1 kHz]: tracks 1.01-1.07, 1.10, 2.01-2.08
 WEB [MP3/320 kbps CBR/44.1 kHz]: track 1.08
 WEB [AAC/192 kbps VBR/48 kHz]: track 1.09
+```
+
+### Информация о компакт-диске
+
+Добавляется в файл только в том случае, если релиз выпускается на CD.  
+  
+Указываются:
+  
+- Каталожный номер (тег `Catalog Number`).
+- Отметки о наличии .cue и .log файлов: `[CUE+LOG]`, `[NO CUE]`, `[NO LOG]`.
+- Оценка лога (log score), полученная в [cambia](https://logs.musichoarders.xyz/), в формате `[XX%LOG]`: `[100%LOG]`.
+- Отметка о собственном рипе: `[SELF-RIP]`.
+
+Например:
+
+```text
+ℹ️ **CD Info:**
+[ARCH-0001] [CUE+LOG] [100%LOG]
+```
+
+```text
+ℹ️ **CD Info:**
+[UPCH-2209] [CUE+LOG] [100%LOG] [SELF-RIP]
+```
+
+```text
+ℹ️ **CD Info:**
+[ARS-023] [NO CUE] [60%LOG]
 ```
 
 ### Треклист
@@ -312,7 +312,10 @@ WEB [FLAC/24-bit/96 kHz]
 🕰 **Total duration:** 44:34
 
 🎧 **Quality:**
-CD [FLAC/16-bit/44.1 kHz] [AONE-0011] [100%LOG]
+CD [FLAC/16-bit/44.1 kHz]
+
+ℹ️ **CD Info:**
+[AONE-0011] [CUE+LOG] [100%LOG]
 
 📝 **Tracklist:**
 01. はにーぽけっと - ゼンマイ恋時計 (T.E.B Summer Mix)
